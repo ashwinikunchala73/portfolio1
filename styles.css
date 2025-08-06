@@ -1,0 +1,140 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+ font-family: 'Segoe UI', sans-serif;
+  background-image: url('data:image/jpeg;base64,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'); /* Replace with your file name */
+  background-size: cover; /* Resize to cover full screen */
+  background-repeat: no-repeat; /* No repeating */
+  background-position: center center; /* Center the image */
+  background-attachment: fixed; /* Keeps it fixed on scroll */
+  color: hsl(239, 83%, 46%); /* Optional: white text if image is dark */
+}
+
+/* Layout */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Header section */
+header {
+  background-color: lch(90.9% 101.73 126.21 / 0.701);
+  color: rgb(23, 11, 11);
+  text-align: center;
+  padding: 4rem 2rem;
+  box-shadow: 0 4px 10px rgba(14, 13, 13, 0.1);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+/* Section titles */
+h2 {
+  color: #003366;
+  margin-bottom: 1rem;
+  border-left: 5px solid hsl(0, 0%, 2%);
+  padding-left: 12px;
+  font-size: 1.8rem;
+}
+
+/* About section */
+.about p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.about a {
+  color: hsl(311, 93%, 53%);
+  text-decoration: none;
+}
+
+.about a:hover {
+  text-decoration: underline;
+}
+
+/* Tools section */
+.tools ul {
+  list-style: circle;
+  padding-left: 0;
+  color: hwb(235 5% 11%);
+}
+
+.tools li {
+  margin-bottom: 0.8rem;
+  font-size: 1.05rem;
+}
+
+/* Projects section */
+.projects .project {
+  background-color: hsla(313, 85%, 48%, 0.352);
+  border-left: 5px solid #0077cc;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px hsla(0, 17%, 9%, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.projects .project:hover {
+  transform: scale(1.02);
+}
+
+.projects h3 {
+  margin-bottom: 0.3rem;
+  color: #003366;
+}
+
+/* Contact section */
+.contact a {
+  color: hsl(307, 85%, 51%);
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+.contact p {
+  margin-bottom: 0.6rem;
+}
+
+/* Footer */
+footer {
+  background-color: lab(85.33% -43.52 80.89 / 0.634);
+  color: hsl(187, 23%, 8%);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.95rem;
+  margin-top: 2rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .container {
+    padding: 1.5rem;
+  }
+
+  .projects .project {
+    padding: 1rem;
+  }
+}
